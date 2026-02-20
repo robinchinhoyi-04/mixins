@@ -1,0 +1,29 @@
+@import 'variables';
+@import 'mixins';
+
+body {
+    margin: 0;
+    padding: $spacing-unit * 2;
+    background-color: $glamour-cream;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+  @include style-heading(3.5rem);
+}
+
+h2 {
+  @include style-heading(2.2rem, $glamour-gold);
+}
+
+p {
+  @include style-body;
+}
+
+.salon-footer {
+  @include style-body(0.9rem);
+  text-align: center;
+  border-top: 1px solid $glamour-gold;
+}
